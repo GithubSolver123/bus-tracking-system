@@ -1,0 +1,12 @@
+route_id,bus_id,stop_name,latitude,longitude,sequence
+1,101,"Udhna Darwaja Bus Stop",21.1824,72.8316,1
+1,101,"Surat Railway Station",21.2041,72.8403,2
+1,101,"Athwa Lines Bus Stop",21.1956,72.8345,3
+1,101,"City Light Area",21.1889,72.8287,4
+1,101,"Adajan Gam Bus Stop",21.1812,72.8229,5
+1,101,"Parle Point",21.1735,72.8171,6
+1,101,"Vesu Bus Stop",21.1658,72.8113,7
+1,101,"Dumas Road",21.1581,72.8055,8
+1,101,"Piplod Bus Stop",21.1504,72.7997,9
+1,101,"Sachin GIDC",21.1427,72.7939,10
+
